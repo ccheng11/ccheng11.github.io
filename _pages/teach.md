@@ -12,7 +12,7 @@ redirect_from:
 ## Birkbeck
 
   - Undergraduate
-    - Introduction to Comparative Politics
+    - [Comparative Government and Politics](https://www.bbk.ac.uk/courses/module/FFPO956S4){:target="_blank"}
     - [Chinese Politics in Comparative Perspective](https://www.bbk.ac.uk/courses/modules/sspo/SSPO273S6){:target="_blank"} [[**Reading List**](https://github.com/ccheng11/BBK/tree/main/Modules/03%20CPCP){:target="_blank"}]
 
   - Postgraduate
